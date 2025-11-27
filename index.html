@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+<header id="main-header">
+    <div class="logo"></div>
+    <nav>
+        <a href=""></a>
+    </nav>
+</header>
+    
+    <style>
+#main-header .logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+#main-header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+#main-header nav a:hover {
+    color: black;
+}
+
+        .title-name{
+        font-size: 50px;
+        text-shadow: 1px 1px 23px ;
+    }
+    body{
+        margin-top: 50px;
+        position: center;
+        color: rgb(255, 255, 255);
+        background-color :rgb(117, 20, 20);
+    }
+    .profile-config{
+        position: relative;
+        width: 250px;
+        height: 250px;
+        perspective: 600px;
+    }
+
+.profile-config {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    perspective: 600px;
+    transform-style: preserve-3d;
+}
+
+.profile-front, .profile-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    backface-visibility: hidden;
+    transition: transform 1s;
+}
+
+.profile-front {
+    background-image: url("test.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    transform: rotateY(0deg);
+}
+
+.profile-back{
+    background-color: rgb(68, 53, 53);
+    overflow: hidden;
+    background-image: url("download.jpg");
+}
+.profile-back {
+    transform: rotateY(-180deg);  /* Rückseite initial 180° */
+}
+
+.profile-config:hover .profile-front {
+    transform: rotateY(180deg);  /* Front wegdrehen */
+}
+
+.profile-config:hover .profile-back {
+    transform: rotateY(0deg);    /* Back nach vorne */
+}
+
+    #title-Desc{
+        font-size: 13;
+    }
+    .wrap{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+    .cursor {
+    display: inline-block;
+    position: relative;
+    }
+    .cursor::after {
+    content: "_";
+    width: 0px;
+    height: 4mm;
+    position: absolute;
+    right: -5px;
+    top: -8px;
+    animation: blink 0.9s step-end infinite;
+    }
+    @keyframes blink {
+    50% { opacity: 0; }
+    }
+    #barrier{
+        width: 1200px;
+        margin-bottom: 50px; 
+        border: 2.2px black solid ;
+    }
+    .align{
+        display:flex;
+        gap: 345px;
+        padding-bottom: 100px;
+
+    }
+
+    #barrier-left{
+        left: 0px;
+    }
+    #barrier-middle{
+
+        right:0;
+    }
+    #barrier-right{
+        right: 50%;
+    }
+    #tree-room{
+        padding-top: 100px;
+        position: relative;
+    }
+    .tree-branch1{
+        width: 0px;   height: 600px;  border: black 2.2px solid;  position: absolute; border-radius: 10px;
+        
+    }
+    h3{
+        color: rgb(255, 255, 255);
+    }
+    .h3-title{
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+.button-github {
+    width: 260px;
+    height: 350px;
+    perspective: 600px;
+    position: relative;
+    
+}
+.front {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    box-shadow: 1px 10px 25px rgb(0, 0, 0);
+    backface-visibility: hidden;
+    border-radius: 20px;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    
+    box-sizing: border-box ;
+
+    word-wrap: break-word;
+    white-space: normal;
+
+    transition: transform 1s; 
+    background: rgb(47, 56, 47);
+    text-decoration: none;
+}
+
+.back{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    box-shadow: 1px 10px 25px rgb(0, 0, 0);
+    color:white;
+    border-radius: 20px;
+    font-size:x-large;
+z-index: 2;
+    backface-visibility: hidden;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+
+    box-sizing: border-box;
+    overflow: hidden; 
+    word-wrap: break-word;
+    
+    transition: transform 1s; 
+    text-decoration: none;
+}
+.back {
+    transform: rotateY(-180deg);
+}
+/* Hover flip */
+.button-github:hover .front {
+    transform: rotateY(180deg);
+}
+
+.button-github:hover .back {
+    transform: rotateY(0deg);
+}
+img{
+    height: 100%;
+    width: 100%;
+    object-fit:cover;
+}
+.line{
+    background: black;
+    position: absolute;
+    bottom: -280px;
+    height: 280px;
+    width: 4px;
+    right: 50%;
+    z-index: -1;
+
+}
+
+    </style>
+  <div class="wrap">
+ <br>
+ <div class="cursor title-name">Veidil Sulejmani</div>
+        <div class="profile-config">
+                <div  class="profile-front">   <div class="line"></div>   </div>
+                <a class="profile-back" href="test.png" download>
+                    
+                </a>
+        </div>
+<!-- 
+      <p class="title-name" style="font-size: 25px;"> Meine Projekte!</p> -->
+
+        <div id="tree-room">
+            <div id="barrier-left" class="tree-branch1"> </div>
+            <div id="barrier-middle" class="tree-branch1"> </div>
+            <div id="barrier-right" class="tree-branch1"> </div>
+            <div id="barrier"> </div>
+        </div>
+
+        
+        <div class="align">
+            <div class="button-github">
+                    <div href="https://github.com/JustVidel?tab=repositories" target="_blank" class="front" style="font-size: 30px;text-align:center;" >
+                        <h3 class="h3-title">SSNC Checker</h3>
+                    </div>
+                    <a href="https://github.com/JustVidel?tab=repositories" target="_blank" class="back"   ><img src="githubblacki.png"> </a>            
+            </div>
+            <div class="button-github">
+                    <div href="https://github.com/JustVidel?tab=repositories" target="_blank" class="front" style="font-size: 30px;" ><h3 class="h3-title">Netzwerkgeräte</h3> </div>
+                    <a href="https://github.com/JustVidel?tab=repositories" target="_blank" class="back"  ><img src="github.png"></a>            
+            </div>
+            <div class="button-github">
+                    <div href="https://github.com/JustVidel?tab=repositories" target="_blank" class="front"  style="font-size: 30px;"><h3 class="h3-title">Chirp Social</h3> </div>
+                    <a href="https://github.com/JustVidel?tab=repositories" target="_blank" class="back"  ><img src="github.png"></a>            
+            </div>
+        </div> 
+
+        <div class="align">
+            <div class="button-github">
+                <div href="https://github.com/JustVidel?tab=repositories" target="_blank" class="front" style="font-size: 30px;text-align:center;" >
+                    <h3 class="h3-title">Cookie Clicker</h3>
+                </div>
+                <a href="https://github.com/JustVidel?tab=repositories" target="_blank" class="back"   ><img src="githubblacki.png"> </a> 
+            </div>
+                        <div class="button-github">
+                <div href="https://github.com/JustVidel?tab=repositories" target="_blank" class="front" style="font-size: 30px;text-align:center;" >
+                    <h3 class="h3-title">Discord Bot</h3>
+                </div>
+                <a href="https://github.com/JustVidel?tab=repositories" target="_blank" class="back"   ><img src="githubblacki.png"> </a> 
+            </div>
+                        <div class="button-github">
+                <div href="https://github.com/JustVidel?tab=repositories" target="_blank" class="front" style="font-size: 30px;text-align:center;" >
+                    <h3 class="h3-title">Werbung Game</h3>
+                </div>
+                <a href="https://github.com/JustVidel?tab=repositories" target="_blank" class="back"   ><img src="githubblacki.png"> </a> 
+            </div>
+        </div>
+</div>
+
+</body>
+</html>
